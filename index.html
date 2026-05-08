@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сравнение JSON файлов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Сравнение двух JSON файлов</h1>
+        <p>Загрузите два файла и нажмите «Сравнить»</p>
+    </div>
+
+    <div class="upload-area">
+        <div class="file-box" id="fileBox1">
+            <label class="file-label" for="file1">
+                <span class="file-icon">📄</span>
+                <span>Выберите первый JSON файл</span>
+            </label>
+            <input type="file" id="file1" accept=".json">
+            <div class="file-name" id="fileName1">Файл не выбран</div>
+        </div>
+
+        <div class="vs-badge">VS</div>
+
+        <div class="file-box" id="fileBox2">
+            <label class="file-label" for="file2">
+                <span class="file-icon">📄</span>
+                <span>Выберите второй JSON файл</span>
+            </label>
+            <input type="file" id="file2" accept=".json">
+            <div class="file-name" id="fileName2">Файл не выбран</div>
+        </div>
+    </div>
+
+    <button id="compareBtn" disabled>Сравнить файлы</button>
+
+    <div class="result" id="result" style="display: none;">
+        <h3>Результат сравнения:</h3>
+        <div id="resultContent"></div>
+    </div>
+
+    <div class="error" id="error" style="display: none;"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
